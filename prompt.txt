@@ -1,0 +1,1 @@
+Build R1 for the make.fun competition "One-Sentence Moon Restaurant Review": one sentence reviewing the Moon as a restaurant, max 240 characters.
